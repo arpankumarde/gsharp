@@ -9,6 +9,7 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@monaco-editor/react": "4.8.0-rc.3",
     "@phosphor-icons/react": "^2.1.10",
     "@prisma/adapter-pg": "^7.0.1",
     "@prisma/client": "^7.0.1",
