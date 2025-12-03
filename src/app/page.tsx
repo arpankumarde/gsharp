@@ -1,9 +1,8 @@
 "use client";
 
 import CodeEditorWindow from "@/components/blocks/CodeEditor";
+import languages from "@/data/languages";
 import { useState } from "react";
-
-const languages = ["cpp", "javascript", "python", "java"];
 
 const Page = () => {
   const [code, setCode] = useState<string>("Sample output");
@@ -19,8 +18,8 @@ const Page = () => {
       <h1>Code Editor</h1>
       <select value={language} onChange={(e) => setLanguage(e.target.value)}>
         {languages.map((lang) => (
-          <option key={lang} value={lang}>
-            {lang}
+          <option key={lang.id} value={lang.code}>
+            {lang.name}
           </option>
         ))}
       </select>
