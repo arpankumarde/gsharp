@@ -120,3 +120,12 @@
     @apply bg-background text-foreground;
   }
 }
+
+:root {
+  --navy-blue: #1e3a8a;
+  --royal-blue: #1e40af;
+  --deep-navy: #0f172a;
+  --golden: #d4af37;
+  --golden-light: #fbbf24;
+  --golden-dark: #b8860b;
+}

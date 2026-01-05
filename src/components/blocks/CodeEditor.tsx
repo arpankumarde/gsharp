@@ -25,19 +25,25 @@ const CodeEditorWindow = ({
   };
 
   return (
-    <div
-      className="overlay rounded-md overflow-hidden w-full h-full shadow-4xl"
-      style={{ display: "inline-block", width: "50vw" }}
-    >
+    <div className="w-full h-full" style={{ height: '100%' }}>
       <Editor
-        height="85vh"
-        width={`100%`}
+        height="100%"
+        width="100%"
         defaultLanguage="javascript"
         language={language || "javascript"}
         value={value}
         theme={theme}
-        defaultValue="// some comment"
+        defaultValue="// Start here"
         onChange={handleEditorChange}
+        options={{
+          fontSize: 14,
+          minimap: { enabled: true },
+          scrollBeyondLastLine: false,
+          automaticLayout: true,
+          tabSize: 2,
+          wordWrap: "on",
+          padding: { top: 16, bottom: 16 },
+        }}
       />
     </div>
   );
